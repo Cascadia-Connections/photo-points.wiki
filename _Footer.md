@@ -1,0 +1,1 @@
+_PhotoPoints is an collaborative effort by the [Friends of North Creek Forest](https://www.friendsnorthcreekforest.org/) and students in the Web Application Programming [(AAS degree) program at Cascadia College](http://www.cascadia.edu/programs/certificate/web.aspx)_
