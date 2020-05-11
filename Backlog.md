@@ -1,11 +1,7 @@
-1) Approve and Deny buttons below each photo that is pending approval 
-2) Create controllers to connect the captures in the database to the view
-3) Ability to display full-size photo
-4) Add functionality that allows the administrator to tag photos
-5) Add functionality to add notes to the photos
-6) Add functionality for tag-associated notifications to collaborators
-7) API for Admin and Mobile apps to use
-8) Firefox styling bugs (bootstrap and header.css and footer.css not loading)
+1) API for Admin and Mobile apps to use
+2) Refactor Search, Pending, and other Captures pages into one Controller/View/Action
+3) Add functionality for tag-associated notifications to collaborators
+4) Add functionality to communicate with the photographer through notes in the Captures
+5) Firefox styling bugs (bootstrap and header.css and footer.css not loading)
     
-
 
