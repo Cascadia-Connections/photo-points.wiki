@@ -7,5 +7,6 @@ The Application should present an easy way for administrators of the service to:
 2) Edit the pending capture information by adding tags or notes
 3) Approve/Deny the pending captures
 4) Search through approved captures
+5) Notify a Collaborator when an approved capture contains a tag they follow
 
 
