@@ -14,7 +14,7 @@ were no results.
 Acceptance Criteria: I receive a message when my results are empty after a search of
 the database.
 
-User Stories For Sprint 2:
+User Stories For Sprint 2 and 3:
 
 1) Goal : As an admin, I want to be able to approve or deny a pending capture without having to view all of the details.
 
